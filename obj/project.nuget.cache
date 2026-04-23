@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GsbB0Bgvwtg=",
+  "dgSpecHash": "bUy+LlAoCeM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\diana\\Desktop\\Gonçalo\\FileReaderLibrary\\FileReaderLibrary.csproj",
+  "projectFilePath": "C:\\Users\\diana\\Desktop\\Gonçalo\\cocus-backend-challenge-exercise3\\FileReaderLibrary\\FileReaderLibrary.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\diana\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.7\\microsoft.extensions.configuration.10.0.7.nupkg.sha512",
     "C:\\Users\\diana\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.7\\microsoft.extensions.configuration.abstractions.10.0.7.nupkg.sha512",
