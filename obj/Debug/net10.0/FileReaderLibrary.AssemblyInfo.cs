@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FileReaderLibrary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58c5435502ddcb0b85a35d8b7c285839b29b8f8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24e7a0fc832cc758a780462dbe10f68e7ed6d125")]
 [assembly: System.Reflection.AssemblyProductAttribute("FileReaderLibrary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FileReaderLibrary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

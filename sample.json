@@ -1,5 +1,4 @@
 {
     "message": "Hello from JSON!",
-    "version": 7,
-    "features": ["txt", "xml", "encrypted", "secured", "json"]
+    "version": 8
 }
