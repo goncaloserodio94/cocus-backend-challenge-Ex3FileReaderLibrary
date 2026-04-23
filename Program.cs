@@ -5,7 +5,7 @@ var aes = new AesEncryptionService();
 
 // Plain TXT
 string txtPath = "sample.txt";
-File.WriteAllText(txtPath, "Hello from the FileReaderLibrary! This is v8.");
+File.WriteAllText(txtPath, "Hello from the FileReaderLibrary! This is v9.");
 Console.WriteLine("TXT content:");
 Console.WriteLine(FileReaderFactory.GetReader(txtPath).Read(txtPath));
 Console.WriteLine();
@@ -16,7 +16,7 @@ File.WriteAllText(xmlPath, """
     <?xml version="1.0" encoding="utf-8"?>
     <root>
         <message>Hello from XML!</message>
-        <version>8</version>
+        <version>9</version>
     </root>
     """);
 Console.WriteLine("XML content:");
@@ -28,7 +28,7 @@ string jsonPath = "sample.json";
 File.WriteAllText(jsonPath, """
     {
         "message": "Hello from JSON!",
-        "version": 8
+        "version": 9
     }
     """);
 Console.WriteLine("JSON content:");
@@ -37,7 +37,7 @@ Console.WriteLine();
 
 // Encrypted TXT
 string encryptedTxtPath = "sample_encrypted.txt";
-File.WriteAllBytes(encryptedTxtPath, aes.Encrypt("Secret TXT message - v8."));
+File.WriteAllBytes(encryptedTxtPath, aes.Encrypt("Secret TXT message - v9."));
 Console.WriteLine("Encrypted TXT (decrypted):");
 Console.WriteLine(FileReaderFactory.GetReader(encryptedTxtPath, encrypted: true).Read(encryptedTxtPath));
 Console.WriteLine();
@@ -48,7 +48,7 @@ File.WriteAllBytes(encryptedXmlPath, aes.Encrypt("""
     <?xml version="1.0" encoding="utf-8"?>
     <root>
         <secret>This XML was encrypted!</secret>
-        <version>8</version>
+        <version>9</version>
     </root>
     """));
 Console.WriteLine("Encrypted XML (decrypted):");
@@ -60,7 +60,7 @@ string encryptedJsonPath = "sample_encrypted.json";
 File.WriteAllBytes(encryptedJsonPath, aes.Encrypt("""
     {
         "secret": "This JSON was encrypted!",
-        "version": 8
+        "version": 9
     }
     """));
 Console.WriteLine("Encrypted JSON (decrypted):");
@@ -103,6 +103,30 @@ Console.WriteLine("Secured XML as GUEST:");
 try
 {
     Console.WriteLine(FileReaderFactory.GetReader(confidentialXmlPath, secured: true, userRole: "guest").Read(confidentialXmlPath));
+}
+catch (UnauthorizedAccessException ex)
+{
+    Console.WriteLine($"Access denied: {ex.Message}");
+}
+Console.WriteLine();
+
+// Secured JSON - ADMIN
+string confidentialJsonPath = "confidential.json";
+File.WriteAllText(confidentialJsonPath, """
+    {
+        "secret": "Top secret JSON!",
+        "version": 9
+    }
+    """);
+Console.WriteLine("Secured JSON as ADMIN:");
+Console.WriteLine(FileReaderFactory.GetReader(confidentialJsonPath, secured: true, userRole: "admin").Read(confidentialJsonPath));
+Console.WriteLine();
+
+// Secured JSON - GUEST (blocked)
+Console.WriteLine("Secured JSON as GUEST:");
+try
+{
+    Console.WriteLine(FileReaderFactory.GetReader(confidentialJsonPath, secured: true, userRole: "guest").Read(confidentialJsonPath));
 }
 catch (UnauthorizedAccessException ex)
 {
