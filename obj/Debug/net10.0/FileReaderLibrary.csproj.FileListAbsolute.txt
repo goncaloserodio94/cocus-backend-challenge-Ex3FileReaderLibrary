@@ -12,3 +12,14 @@ C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\refint\FileR
 C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.pdb
 C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.genruntimeconfig.cache
 C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\ref\FileReaderLibrary.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.csproj.AssemblyReference.cache
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\appsettings.json
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileRead.47B90FFA.Up2Date
