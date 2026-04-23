@@ -1,0 +1,14 @@
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\FileReaderLibrary.exe
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\FileReaderLibrary.deps.json
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\FileReaderLibrary.runtimeconfig.json
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\FileReaderLibrary.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\bin\Debug\net10.0\FileReaderLibrary.pdb
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.AssemblyInfoInputs.cache
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.AssemblyInfo.cs
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.csproj.CoreCompileInputs.cache
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\refint\FileReaderLibrary.dll
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.pdb
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\FileReaderLibrary.genruntimeconfig.cache
+C:\Users\diana\Desktop\Gonçalo\FileReaderLibrary\obj\Debug\net10.0\ref\FileReaderLibrary.dll
