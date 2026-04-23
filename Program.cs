@@ -3,10 +3,9 @@ using FileReaderLibrary.Factory;
 
 // Test TXT
 string txtPath = "sample.txt";
-File.WriteAllText(txtPath, "Hello from the FileReaderLibrary! This is v3.");
-var txtReader = FileReaderFactory.GetReader(txtPath);
+File.WriteAllText(txtPath, "Hello from the FileReaderLibrary! This is v4.");
 Console.WriteLine("TXT content:");
-Console.WriteLine(txtReader.Read(txtPath));
+Console.WriteLine(FileReaderFactory.GetReader(txtPath).Read(txtPath));
 Console.WriteLine();
 
 // Test XML
@@ -15,20 +14,40 @@ File.WriteAllText(xmlPath, """
     <?xml version="1.0" encoding="utf-8"?>
     <root>
         <message>Hello from XML!</message>
-        <version>3</version>
+        <version>4</version>
     </root>
     """);
-var xmlReader = FileReaderFactory.GetReader(xmlPath);
 Console.WriteLine("XML content:");
-Console.WriteLine(xmlReader.Read(xmlPath));
+Console.WriteLine(FileReaderFactory.GetReader(xmlPath).Read(xmlPath));
 Console.WriteLine();
 
 // Test Encrypted TXT
 string encryptedPath = "sample_encrypted.txt";
 var aes = new AesEncryptionService();
-byte[] encrypted = aes.Encrypt("Hello! This is a secret encrypted message - v3.");
-File.WriteAllBytes(encryptedPath, encrypted);
+File.WriteAllBytes(encryptedPath, aes.Encrypt("Secret message - v4."));
+Console.WriteLine("Encrypted TXT (decrypted):");
+Console.WriteLine(FileReaderFactory.GetReader(encryptedPath, encrypted: true).Read(encryptedPath));
+Console.WriteLine();
 
-var encryptedReader = FileReaderFactory.GetReader(encryptedPath, encrypted: true);
-Console.WriteLine("Encrypted TXT content (decrypted):");
-Console.WriteLine(encryptedReader.Read(encryptedPath));
+// Test Secured XML - ADMIN (can read everything)
+string confidentialPath = "confidential.xml";
+File.WriteAllText(confidentialPath, """
+    <?xml version="1.0" encoding="utf-8"?>
+    <root>
+        <secret>Top secret content!</secret>
+    </root>
+    """);
+Console.WriteLine("Secured XML as ADMIN:");
+Console.WriteLine(FileReaderFactory.GetReader(confidentialPath, secured: true, userRole: "admin").Read(confidentialPath));
+Console.WriteLine();
+
+// Test Secured XML - GUEST (should be blocked)
+Console.WriteLine("Secured XML as GUEST:");
+try
+{
+    Console.WriteLine(FileReaderFactory.GetReader(confidentialPath, secured: true, userRole: "guest").Read(confidentialPath));
+}
+catch (UnauthorizedAccessException ex)
+{
+    Console.WriteLine($"Access denied: {ex.Message}");
+}
